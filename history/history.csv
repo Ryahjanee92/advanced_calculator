@@ -1,0 +1,3 @@
+timestamp,operation,operand1,operand2,result
+2025-10-26 16:48:03.942187,sub,3,4,-1
+2025-10-26 16:48:03.942387,mul,5,6,30

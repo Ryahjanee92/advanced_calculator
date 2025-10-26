@@ -1,0 +1,297 @@
+2025-10-26 16:37:04,215 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:37:04,215 |    DEBUG | app.operations | Adding 1 + 2
+2025-10-26 16:37:04,215 |     INFO | app.operations | Result of 1 + 2 = 3
+2025-10-26 16:37:04,216 |    DEBUG | app.operations | Creating operation: sub
+2025-10-26 16:37:04,217 |    DEBUG | app.operations | Subtracting 5 - 3
+2025-10-26 16:37:04,217 |     INFO | app.operations | Result of 5 - 3 = 2
+2025-10-26 16:37:04,218 |    DEBUG | app.operations | Creating operation: mul
+2025-10-26 16:37:04,218 |    DEBUG | app.operations | Multiplying 4 * 2.5
+2025-10-26 16:37:04,221 |     INFO | app.operations | Result of 4 * 2.5 = 10.0
+2025-10-26 16:37:04,222 |    DEBUG | app.operations | Creating operation: div
+2025-10-26 16:37:04,223 |    DEBUG | app.operations | Dividing 5 / 2
+2025-10-26 16:37:04,223 |     INFO | app.operations | Result of 5 / 2 = 2.5
+2025-10-26 16:37:04,224 |    DEBUG | app.operations | Creating operation: div
+2025-10-26 16:37:04,224 |    DEBUG | app.operations | Dividing 1 / 0
+2025-10-26 16:37:04,224 |    ERROR | app.operations | division by zero
+2025-10-26 16:37:04,225 |    DEBUG | app.operations | Creating operation: unknown
+2025-10-26 16:37:04,225 |    ERROR | app.operations | unsupported operation: unknown
+2025-10-26 16:39:36,287 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:39:36,287 |    DEBUG | app.operations | Adding 1 + 2
+2025-10-26 16:39:36,287 |     INFO | app.operations | Result of 1 + 2 = 3
+2025-10-26 16:39:36,289 |    DEBUG | app.operations | Creating operation: sub
+2025-10-26 16:39:36,289 |    DEBUG | app.operations | Subtracting 5 - 3
+2025-10-26 16:39:36,289 |     INFO | app.operations | Result of 5 - 3 = 2
+2025-10-26 16:39:36,290 |    DEBUG | app.operations | Creating operation: mul
+2025-10-26 16:39:36,290 |    DEBUG | app.operations | Multiplying 4 * 2.5
+2025-10-26 16:39:36,290 |     INFO | app.operations | Result of 4 * 2.5 = 10.0
+2025-10-26 16:39:36,292 |    DEBUG | app.operations | Creating operation: div
+2025-10-26 16:39:36,292 |    DEBUG | app.operations | Dividing 5 / 2
+2025-10-26 16:39:36,292 |     INFO | app.operations | Result of 5 / 2 = 2.5
+2025-10-26 16:39:36,293 |    DEBUG | app.operations | Creating operation: div
+2025-10-26 16:39:36,293 |    DEBUG | app.operations | Dividing 1 / 0
+2025-10-26 16:39:36,293 |    ERROR | app.operations | division by zero
+2025-10-26 16:39:36,294 |    DEBUG | app.operations | Creating operation: unknown
+2025-10-26 16:39:36,294 |    ERROR | app.operations | unsupported operation: unknown
+2025-10-26 16:44:58,964 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:44:58,964 |    DEBUG | app.operations | Adding 2 + 3
+2025-10-26 16:44:58,964 |     INFO | app.operations | Result of 2 + 3 = 5
+2025-10-26 16:44:58,971 |     INFO | app.calculator | Saved 1 records to C:\Users\maria\Midterm\history\history.csv
+2025-10-26 16:44:58,973 |    DEBUG | app.operations | Creating operation: div
+2025-10-26 16:44:58,973 |    DEBUG | app.operations | Dividing 10 / 3
+2025-10-26 16:44:58,973 |     INFO | app.operations | Result of 10 / 3 = 3.3333333333333335
+2025-10-26 16:44:58,975 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:44:58,975 |    DEBUG | app.operations | Adding 2 + 3
+2025-10-26 16:44:58,975 |     INFO | app.operations | Result of 2 + 3 = 5
+2025-10-26 16:44:58,977 |     INFO | app.calculator | Saved 1 records to C:\Users\maria\Midterm\history\history.csv
+2025-10-26 16:44:58,977 |    DEBUG | app.operations | Creating operation: mul
+2025-10-26 16:44:58,977 |    DEBUG | app.operations | Multiplying 4 * 5
+2025-10-26 16:44:58,977 |     INFO | app.operations | Result of 4 * 5 = 20
+2025-10-26 16:44:58,978 |     INFO | app.calculator | Saved 2 records to C:\Users\maria\Midterm\history\history.csv
+2025-10-26 16:44:58,982 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:44:58,982 |    DEBUG | app.operations | Adding 2 + 3
+2025-10-26 16:44:58,982 |     INFO | app.operations | Result of 2 + 3 = 5
+2025-10-26 16:44:58,983 |     INFO | app.calculator | Saved 1 records to history\history.csv
+2025-10-26 16:44:58,985 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:44:58,985 |    DEBUG | app.operations | Adding 2 + 3
+2025-10-26 16:44:58,985 |     INFO | app.operations | Result of 2 + 3 = 5
+2025-10-26 16:44:58,986 |     INFO | app.calculator | Saved 1 records to C:\Users\maria\Midterm\history\history.csv
+2025-10-26 16:44:58,986 |     INFO | app.calculator | Saved 1 records to C:\Users\maria\Midterm\history\history.csv
+2025-10-26 16:44:59,117 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:44:59,117 |    DEBUG | app.operations | Adding 1 + 2
+2025-10-26 16:44:59,117 |     INFO | app.operations | Result of 1 + 2 = 3
+2025-10-26 16:44:59,117 |    DEBUG | app.operations | Creating operation: sub
+2025-10-26 16:44:59,117 |    DEBUG | app.operations | Subtracting 3 - 4
+2025-10-26 16:44:59,117 |     INFO | app.operations | Result of 3 - 4 = -1
+2025-10-26 16:44:59,117 |    DEBUG | app.operations | Creating operation: mul
+2025-10-26 16:44:59,117 |    DEBUG | app.operations | Multiplying 5 * 6
+2025-10-26 16:44:59,117 |     INFO | app.operations | Result of 5 * 6 = 30
+2025-10-26 16:44:59,118 |     INFO | app.calculator | Saved 2 records to history\history.csv
+2025-10-26 16:44:59,125 |     INFO | app.calculator | Loaded 1 records from C:\Users\maria\Midterm\history\history.csv
+2025-10-26 16:44:59,127 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:44:59,127 |    DEBUG | app.operations | Adding 1 + 2
+2025-10-26 16:44:59,127 |     INFO | app.operations | Result of 1 + 2 = 3
+2025-10-26 16:44:59,128 |    DEBUG | app.operations | Creating operation: sub
+2025-10-26 16:44:59,128 |    DEBUG | app.operations | Subtracting 5 - 3
+2025-10-26 16:44:59,128 |     INFO | app.operations | Result of 5 - 3 = 2
+2025-10-26 16:44:59,130 |    DEBUG | app.operations | Creating operation: mul
+2025-10-26 16:44:59,130 |    DEBUG | app.operations | Multiplying 4 * 2.5
+2025-10-26 16:44:59,130 |     INFO | app.operations | Result of 4 * 2.5 = 10.0
+2025-10-26 16:44:59,131 |    DEBUG | app.operations | Creating operation: div
+2025-10-26 16:44:59,131 |    DEBUG | app.operations | Dividing 5 / 2
+2025-10-26 16:44:59,131 |     INFO | app.operations | Result of 5 / 2 = 2.5
+2025-10-26 16:44:59,133 |    DEBUG | app.operations | Creating operation: div
+2025-10-26 16:44:59,133 |    DEBUG | app.operations | Dividing 1 / 0
+2025-10-26 16:44:59,133 |    ERROR | app.operations | division by zero
+2025-10-26 16:44:59,134 |    DEBUG | app.operations | Creating operation: unknown
+2025-10-26 16:44:59,134 |    ERROR | app.operations | unsupported operation: unknown
+2025-10-26 16:45:34,645 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:45:34,645 |    DEBUG | app.operations | Adding 2 + 3
+2025-10-26 16:45:34,646 |     INFO | app.operations | Result of 2 + 3 = 5
+2025-10-26 16:45:34,649 |     INFO | app.calculator | Saved 1 records to C:\Users\maria\Midterm\history\history.csv
+2025-10-26 16:45:34,651 |    DEBUG | app.operations | Creating operation: div
+2025-10-26 16:45:34,651 |    DEBUG | app.operations | Dividing 10 / 3
+2025-10-26 16:45:34,651 |     INFO | app.operations | Result of 10 / 3 = 3.3333333333333335
+2025-10-26 16:45:34,652 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:45:34,652 |    DEBUG | app.operations | Adding 2 + 3
+2025-10-26 16:45:34,652 |     INFO | app.operations | Result of 2 + 3 = 5
+2025-10-26 16:45:34,654 |     INFO | app.calculator | Saved 1 records to C:\Users\maria\Midterm\history\history.csv
+2025-10-26 16:45:34,654 |    DEBUG | app.operations | Creating operation: mul
+2025-10-26 16:45:34,654 |    DEBUG | app.operations | Multiplying 4 * 5
+2025-10-26 16:45:34,654 |     INFO | app.operations | Result of 4 * 5 = 20
+2025-10-26 16:45:34,655 |     INFO | app.calculator | Saved 2 records to C:\Users\maria\Midterm\history\history.csv
+2025-10-26 16:45:34,658 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:45:34,658 |    DEBUG | app.operations | Adding 2 + 3
+2025-10-26 16:45:34,659 |     INFO | app.operations | Result of 2 + 3 = 5
+2025-10-26 16:45:34,659 |     INFO | app.calculator | Saved 1 records to history\history.csv
+2025-10-26 16:45:34,661 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:45:34,662 |    DEBUG | app.operations | Adding 2 + 3
+2025-10-26 16:45:34,662 |     INFO | app.operations | Result of 2 + 3 = 5
+2025-10-26 16:45:34,662 |     INFO | app.calculator | Saved 1 records to history\history.csv
+2025-10-26 16:45:34,664 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:45:34,664 |    DEBUG | app.operations | Adding 1 + 2
+2025-10-26 16:45:34,664 |     INFO | app.operations | Result of 1 + 2 = 3
+2025-10-26 16:45:34,664 |    DEBUG | app.operations | Creating operation: sub
+2025-10-26 16:45:34,664 |    DEBUG | app.operations | Subtracting 3 - 4
+2025-10-26 16:45:34,664 |     INFO | app.operations | Result of 3 - 4 = -1
+2025-10-26 16:45:34,664 |    DEBUG | app.operations | Creating operation: mul
+2025-10-26 16:45:34,664 |    DEBUG | app.operations | Multiplying 5 * 6
+2025-10-26 16:45:34,664 |     INFO | app.operations | Result of 5 * 6 = 30
+2025-10-26 16:45:34,761 |     INFO | app.calculator | Loaded 1 records from C:\Users\maria\Midterm\history\history.csv
+2025-10-26 16:45:34,763 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:45:34,763 |    DEBUG | app.operations | Adding 1 + 2
+2025-10-26 16:45:34,763 |     INFO | app.operations | Result of 1 + 2 = 3
+2025-10-26 16:45:34,764 |    DEBUG | app.operations | Creating operation: sub
+2025-10-26 16:45:34,764 |    DEBUG | app.operations | Subtracting 5 - 3
+2025-10-26 16:45:34,764 |     INFO | app.operations | Result of 5 - 3 = 2
+2025-10-26 16:45:34,765 |    DEBUG | app.operations | Creating operation: mul
+2025-10-26 16:45:34,765 |    DEBUG | app.operations | Multiplying 4 * 2.5
+2025-10-26 16:45:34,766 |     INFO | app.operations | Result of 4 * 2.5 = 10.0
+2025-10-26 16:45:34,767 |    DEBUG | app.operations | Creating operation: div
+2025-10-26 16:45:34,767 |    DEBUG | app.operations | Dividing 5 / 2
+2025-10-26 16:45:34,767 |     INFO | app.operations | Result of 5 / 2 = 2.5
+2025-10-26 16:45:34,768 |    DEBUG | app.operations | Creating operation: div
+2025-10-26 16:45:34,768 |    DEBUG | app.operations | Dividing 1 / 0
+2025-10-26 16:45:34,768 |    ERROR | app.operations | division by zero
+2025-10-26 16:45:34,769 |    DEBUG | app.operations | Creating operation: unknown
+2025-10-26 16:45:34,769 |    ERROR | app.operations | unsupported operation: unknown
+2025-10-26 16:45:58,208 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:45:58,209 |    DEBUG | app.operations | Adding 2 + 3
+2025-10-26 16:45:58,209 |     INFO | app.operations | Result of 2 + 3 = 5
+2025-10-26 16:45:58,212 |     INFO | app.calculator | Saved 1 records to C:\Users\maria\Midterm\history\history.csv
+2025-10-26 16:45:58,214 |    DEBUG | app.operations | Creating operation: div
+2025-10-26 16:45:58,214 |    DEBUG | app.operations | Dividing 10 / 3
+2025-10-26 16:45:58,214 |     INFO | app.operations | Result of 10 / 3 = 3.3333333333333335
+2025-10-26 16:45:58,215 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:45:58,215 |    DEBUG | app.operations | Adding 2 + 3
+2025-10-26 16:45:58,215 |     INFO | app.operations | Result of 2 + 3 = 5
+2025-10-26 16:45:58,217 |     INFO | app.calculator | Saved 1 records to C:\Users\maria\Midterm\history\history.csv
+2025-10-26 16:45:58,217 |    DEBUG | app.operations | Creating operation: mul
+2025-10-26 16:45:58,217 |    DEBUG | app.operations | Multiplying 4 * 5
+2025-10-26 16:45:58,217 |     INFO | app.operations | Result of 4 * 5 = 20
+2025-10-26 16:45:58,218 |     INFO | app.calculator | Saved 2 records to C:\Users\maria\Midterm\history\history.csv
+2025-10-26 16:45:58,221 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:45:58,221 |    DEBUG | app.operations | Adding 2 + 3
+2025-10-26 16:45:58,221 |     INFO | app.operations | Result of 2 + 3 = 5
+2025-10-26 16:45:58,222 |     INFO | app.calculator | Saved 1 records to history\history.csv
+2025-10-26 16:45:58,223 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:45:58,223 |    DEBUG | app.operations | Adding 2 + 3
+2025-10-26 16:45:58,223 |     INFO | app.operations | Result of 2 + 3 = 5
+2025-10-26 16:45:58,224 |     INFO | app.calculator | Saved 1 records to history\history.csv
+2025-10-26 16:45:58,226 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:45:58,226 |    DEBUG | app.operations | Adding 1 + 2
+2025-10-26 16:45:58,226 |     INFO | app.operations | Result of 1 + 2 = 3
+2025-10-26 16:45:58,226 |    DEBUG | app.operations | Creating operation: sub
+2025-10-26 16:45:58,226 |    DEBUG | app.operations | Subtracting 3 - 4
+2025-10-26 16:45:58,226 |     INFO | app.operations | Result of 3 - 4 = -1
+2025-10-26 16:45:58,226 |    DEBUG | app.operations | Creating operation: mul
+2025-10-26 16:45:58,226 |    DEBUG | app.operations | Multiplying 5 * 6
+2025-10-26 16:45:58,226 |     INFO | app.operations | Result of 5 * 6 = 30
+2025-10-26 16:45:58,227 |     INFO | app.calculator | Saved 2 records to history\history.csv
+2025-10-26 16:45:58,251 |     INFO | app.calculator | Loaded 2 records from history\history.csv
+2025-10-26 16:45:58,254 |     INFO | app.calculator | Loaded 1 records from C:\Users\maria\Midterm\history\history.csv
+2025-10-26 16:45:58,256 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:45:58,256 |    DEBUG | app.operations | Adding 1 + 2
+2025-10-26 16:45:58,256 |     INFO | app.operations | Result of 1 + 2 = 3
+2025-10-26 16:45:58,257 |    DEBUG | app.operations | Creating operation: sub
+2025-10-26 16:45:58,257 |    DEBUG | app.operations | Subtracting 5 - 3
+2025-10-26 16:45:58,257 |     INFO | app.operations | Result of 5 - 3 = 2
+2025-10-26 16:45:58,259 |    DEBUG | app.operations | Creating operation: mul
+2025-10-26 16:45:58,259 |    DEBUG | app.operations | Multiplying 4 * 2.5
+2025-10-26 16:45:58,259 |     INFO | app.operations | Result of 4 * 2.5 = 10.0
+2025-10-26 16:45:58,260 |    DEBUG | app.operations | Creating operation: div
+2025-10-26 16:45:58,260 |    DEBUG | app.operations | Dividing 5 / 2
+2025-10-26 16:45:58,260 |     INFO | app.operations | Result of 5 / 2 = 2.5
+2025-10-26 16:45:58,261 |    DEBUG | app.operations | Creating operation: div
+2025-10-26 16:45:58,261 |    DEBUG | app.operations | Dividing 1 / 0
+2025-10-26 16:45:58,261 |    ERROR | app.operations | division by zero
+2025-10-26 16:45:58,263 |    DEBUG | app.operations | Creating operation: unknown
+2025-10-26 16:45:58,263 |    ERROR | app.operations | unsupported operation: unknown
+2025-10-26 16:47:14,128 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:47:14,129 |    DEBUG | app.operations | Adding 2 + 3
+2025-10-26 16:47:14,129 |     INFO | app.operations | Result of 2 + 3 = 5
+2025-10-26 16:47:14,135 |     INFO | app.calculator | Saved 1 records to C:\Users\maria\Midterm\history\history.csv
+2025-10-26 16:47:14,137 |    DEBUG | app.operations | Creating operation: div
+2025-10-26 16:47:14,138 |    DEBUG | app.operations | Dividing 10 / 3
+2025-10-26 16:47:14,138 |     INFO | app.operations | Result of 10 / 3 = 3.3333333333333335
+2025-10-26 16:47:14,139 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:47:14,139 |    DEBUG | app.operations | Adding 2 + 3
+2025-10-26 16:47:14,139 |     INFO | app.operations | Result of 2 + 3 = 5
+2025-10-26 16:47:14,141 |     INFO | app.calculator | Saved 1 records to C:\Users\maria\Midterm\history\history.csv
+2025-10-26 16:47:14,141 |    DEBUG | app.operations | Creating operation: mul
+2025-10-26 16:47:14,141 |    DEBUG | app.operations | Multiplying 4 * 5
+2025-10-26 16:47:14,141 |     INFO | app.operations | Result of 4 * 5 = 20
+2025-10-26 16:47:14,143 |     INFO | app.calculator | Saved 2 records to C:\Users\maria\Midterm\history\history.csv
+2025-10-26 16:47:14,145 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:47:14,145 |    DEBUG | app.operations | Adding 2 + 3
+2025-10-26 16:47:14,146 |     INFO | app.operations | Result of 2 + 3 = 5
+2025-10-26 16:47:14,146 |     INFO | app.calculator | Saved 1 records to history\history.csv
+2025-10-26 16:47:14,148 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:47:14,149 |    DEBUG | app.operations | Adding 2 + 3
+2025-10-26 16:47:14,149 |     INFO | app.operations | Result of 2 + 3 = 5
+2025-10-26 16:47:14,149 |     INFO | app.calculator | Saved 1 records to history\history.csv
+2025-10-26 16:47:14,151 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:47:14,151 |    DEBUG | app.operations | Adding 1 + 2
+2025-10-26 16:47:14,152 |     INFO | app.operations | Result of 1 + 2 = 3
+2025-10-26 16:47:14,152 |    DEBUG | app.operations | Creating operation: sub
+2025-10-26 16:47:14,152 |    DEBUG | app.operations | Subtracting 3 - 4
+2025-10-26 16:47:14,152 |     INFO | app.operations | Result of 3 - 4 = -1
+2025-10-26 16:47:14,152 |    DEBUG | app.operations | Creating operation: mul
+2025-10-26 16:47:14,152 |    DEBUG | app.operations | Multiplying 5 * 6
+2025-10-26 16:47:14,152 |     INFO | app.operations | Result of 5 * 6 = 30
+2025-10-26 16:47:14,154 |     INFO | app.calculator | Saved 2 records to history\history.csv
+2025-10-26 16:47:14,176 |     INFO | app.calculator | Loaded 2 records from history\history.csv
+2025-10-26 16:47:14,179 |     INFO | app.calculator | Loaded 1 records from C:\Users\maria\Midterm\history\history.csv
+2025-10-26 16:47:14,182 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:47:14,182 |    DEBUG | app.operations | Adding 1 + 2
+2025-10-26 16:47:14,182 |     INFO | app.operations | Result of 1 + 2 = 3
+2025-10-26 16:47:14,183 |    DEBUG | app.operations | Creating operation: sub
+2025-10-26 16:47:14,183 |    DEBUG | app.operations | Subtracting 5 - 3
+2025-10-26 16:47:14,183 |     INFO | app.operations | Result of 5 - 3 = 2
+2025-10-26 16:47:14,184 |    DEBUG | app.operations | Creating operation: mul
+2025-10-26 16:47:14,184 |    DEBUG | app.operations | Multiplying 4 * 2.5
+2025-10-26 16:47:14,185 |     INFO | app.operations | Result of 4 * 2.5 = 10.0
+2025-10-26 16:47:14,186 |    DEBUG | app.operations | Creating operation: div
+2025-10-26 16:47:14,186 |    DEBUG | app.operations | Dividing 5 / 2
+2025-10-26 16:47:14,186 |     INFO | app.operations | Result of 5 / 2 = 2.5
+2025-10-26 16:47:14,188 |    DEBUG | app.operations | Creating operation: div
+2025-10-26 16:47:14,189 |    DEBUG | app.operations | Dividing 1 / 0
+2025-10-26 16:47:14,189 |    ERROR | app.operations | division by zero
+2025-10-26 16:47:14,191 |    DEBUG | app.operations | Creating operation: unknown
+2025-10-26 16:47:14,191 |    ERROR | app.operations | unsupported operation: unknown
+2025-10-26 16:48:03,914 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:48:03,915 |    DEBUG | app.operations | Adding 2 + 3
+2025-10-26 16:48:03,915 |     INFO | app.operations | Result of 2 + 3 = 5
+2025-10-26 16:48:03,921 |     INFO | app.calculator | Saved 1 records to C:\Users\maria\Midterm\history\history.csv
+2025-10-26 16:48:03,925 |    DEBUG | app.operations | Creating operation: div
+2025-10-26 16:48:03,925 |    DEBUG | app.operations | Dividing 10 / 3
+2025-10-26 16:48:03,925 |     INFO | app.operations | Result of 10 / 3 = 3.3333333333333335
+2025-10-26 16:48:03,927 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:48:03,927 |    DEBUG | app.operations | Adding 2 + 3
+2025-10-26 16:48:03,927 |     INFO | app.operations | Result of 2 + 3 = 5
+2025-10-26 16:48:03,929 |     INFO | app.calculator | Saved 1 records to C:\Users\maria\Midterm\history\history.csv
+2025-10-26 16:48:03,929 |    DEBUG | app.operations | Creating operation: mul
+2025-10-26 16:48:03,929 |    DEBUG | app.operations | Multiplying 4 * 5
+2025-10-26 16:48:03,929 |     INFO | app.operations | Result of 4 * 5 = 20
+2025-10-26 16:48:03,930 |     INFO | app.calculator | Saved 2 records to C:\Users\maria\Midterm\history\history.csv
+2025-10-26 16:48:03,934 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:48:03,934 |    DEBUG | app.operations | Adding 2 + 3
+2025-10-26 16:48:03,934 |     INFO | app.operations | Result of 2 + 3 = 5
+2025-10-26 16:48:03,936 |     INFO | app.calculator | Saved 1 records to history\history.csv
+2025-10-26 16:48:03,938 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:48:03,938 |    DEBUG | app.operations | Adding 2 + 3
+2025-10-26 16:48:03,938 |     INFO | app.operations | Result of 2 + 3 = 5
+2025-10-26 16:48:03,939 |     INFO | app.calculator | Saved 1 records to history\history.csv
+2025-10-26 16:48:03,941 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:48:03,941 |    DEBUG | app.operations | Adding 1 + 2
+2025-10-26 16:48:03,941 |     INFO | app.operations | Result of 1 + 2 = 3
+2025-10-26 16:48:03,941 |    DEBUG | app.operations | Creating operation: sub
+2025-10-26 16:48:03,942 |    DEBUG | app.operations | Subtracting 3 - 4
+2025-10-26 16:48:03,942 |     INFO | app.operations | Result of 3 - 4 = -1
+2025-10-26 16:48:03,942 |    DEBUG | app.operations | Creating operation: mul
+2025-10-26 16:48:03,942 |    DEBUG | app.operations | Multiplying 5 * 6
+2025-10-26 16:48:03,942 |     INFO | app.operations | Result of 5 * 6 = 30
+2025-10-26 16:48:03,944 |     INFO | app.calculator | Saved 2 records to history\history.csv
+2025-10-26 16:48:03,966 |     INFO | app.calculator | Loaded 2 records from history\history.csv
+2025-10-26 16:48:03,969 |     INFO | app.calculator | Loaded 1 records from C:\Users\maria\Midterm\history\history.csv
+2025-10-26 16:48:03,971 |     INFO | app.calculator | No history to save
+2025-10-26 16:48:03,973 |     INFO | app.calculator | No history file at nonexistent.csv
+2025-10-26 16:48:03,974 |    DEBUG | app.operations | Creating operation: div
+2025-10-26 16:48:03,974 |    DEBUG | app.operations | Dividing not / numbers
+2025-10-26 16:48:03,974 |    ERROR | app.operations | invalid operands for division: unsupported operand type(s) for /: 'str' and 'str'
+2025-10-26 16:48:03,978 |    DEBUG | app.operations | Creating operation: add
+2025-10-26 16:48:03,978 |    DEBUG | app.operations | Adding 1 + 2
+2025-10-26 16:48:03,978 |     INFO | app.operations | Result of 1 + 2 = 3
+2025-10-26 16:48:03,979 |    DEBUG | app.operations | Creating operation: sub
+2025-10-26 16:48:03,979 |    DEBUG | app.operations | Subtracting 5 - 3
+2025-10-26 16:48:03,979 |     INFO | app.operations | Result of 5 - 3 = 2
+2025-10-26 16:48:03,981 |    DEBUG | app.operations | Creating operation: mul
+2025-10-26 16:48:03,981 |    DEBUG | app.operations | Multiplying 4 * 2.5
+2025-10-26 16:48:03,981 |     INFO | app.operations | Result of 4 * 2.5 = 10.0
+2025-10-26 16:48:03,982 |    DEBUG | app.operations | Creating operation: div
+2025-10-26 16:48:03,982 |    DEBUG | app.operations | Dividing 5 / 2
+2025-10-26 16:48:03,982 |     INFO | app.operations | Result of 5 / 2 = 2.5
+2025-10-26 16:48:03,983 |    DEBUG | app.operations | Creating operation: div
+2025-10-26 16:48:03,983 |    DEBUG | app.operations | Dividing 1 / 0
+2025-10-26 16:48:03,983 |    ERROR | app.operations | division by zero
+2025-10-26 16:48:03,985 |    DEBUG | app.operations | Creating operation: unknown
+2025-10-26 16:48:03,985 |    ERROR | app.operations | unsupported operation: unknown
